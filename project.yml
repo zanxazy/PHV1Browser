@@ -1,0 +1,17 @@
+name: MyBrowser
+options:
+  bundleIdPrefix: com.example
+targets:
+  MyBrowser:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [App]
+    info:
+      path: App/Info.plist
+      properties:
+        UILaunchScreen: {}
+        NSPhotoLibraryAddUsageDescription: Чтобы сохранять видео в галерею
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
